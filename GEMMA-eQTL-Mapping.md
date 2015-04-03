@@ -84,10 +84,10 @@ For this experiment we chose xx model
 
 GEMMA runs a model based on one phenoptype so we needed to cycle through all of the phenotype columns in the fam file. 
 
-Example running GEMMA script ./bin/gemma -bfile ./73Indivs -k addSNP1415.coef.3671 -lmm 1 -n 1 -o Test -km 2
+Example running GEMMA script: ./bin/gemma -bfile ./73Indivs -k addSNP1415.coef.3671 -lmm 1 -n 1 -o Test -km 2
 
--n specifies which phenotype column (1=6th column)
--lmm specifies the linear model used
--km specifies the type of kinship matrix
--k specifies the kinship matrix
--bfile specifies the PLINK file (must be bed)
+* -n specifies which phenotype column (1=6th column)
+* -lmm specifies the linear model used
+* -km specifies the type of kinship matrix
+* -k specifies the kinship matrix
+* -bfile specifies the PLINK file (must be bed)
