@@ -63,6 +63,11 @@ Writing genotype bitfile to [ 73Indivs.bed ]
 Using (default) SNP-major mode
 
 
+## Phenotypes
+To add in expression phenotypes add them as column 6 and beyond to the 73Indivs.fam file
+Using excel copy columns from OriginGeneExpression_Normalized_GEMMA into columns 6 and beyond
 
-
-
+## Covariates
+GEMMA automatically uses sex as a covariate (column 5 in the fam file)
+To add batch and pluriscore I created a separate covariate file Covars_forGEMMA.txt
+Remove the column with sex and add the first column with an intercept -_** following the GEMMA example I used 1 as the intercept**_
