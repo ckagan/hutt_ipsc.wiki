@@ -2,6 +2,7 @@
 
 ## Genotypes 
 Genotype data on 75 Hutterite individuals from Ober Lab
+For the initial mapping we are just using the affy-combined genotype data. The positions are with respect to build 37/hg19.
 
 William pulled data using the following PLINK command:
 
